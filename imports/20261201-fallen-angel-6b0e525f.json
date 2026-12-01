@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-01",
+  "imported_at": "2026-12-01T12:54:03+08:00",
+  "category": "墮天使",
+  "task_id": "t_af1d79ccb7ef4c18b946",
+  "source_share_id": "6b0e525f-7520-83ee-bf10-3517ffff7867",
+  "overlap_boundary": {
+    "source_file_id": "file_000000002c7c82118aee90fb11b17308",
+    "existing_image": "images/墮天使/Rumi.png",
+    "sha256": "06c47377e7a15e54bdc5c2ce4172e879287517763d943c01fa409ffee2438b97"
+  },
+  "image_handling": "Original PNG bytes and dimensions preserved without mirroring. Scanned backward and stopped at the first known source file ID.",
+  "prompt_handling": "Full original user prompt followed by standalone character and composition details from the conversation and matching output.",
+  "summary": {
+    "source_images_after_overlap": 4,
+    "added": 4,
+    "skipped_duplicates": 0,
+    "same_prompt_image_comparisons": 0
+  },
+  "images": [
+    {
+      "source_file_id": "file_000000001178821198cbbe3fc244f7aa",
+      "source_message_id": "0853fc04-37ed-4454-ba41-d5692aef47b6",
+      "prompt_message_id": "8dcbc219-14fb-42d2-8e82-c43982179992",
+      "title": "月下櫻花墮天使尤娜",
+      "source_prompt": "生成 19，沿用最新版暗黑墮落天使系列 V5.0 規格，成年角色，無光環、無裙擺，超寫實真人肌膚、自然細微毛孔及精緻五官，獨立姿勢與鏡頭，避免重複跪姿、仰頭及托頭姿勢，正確人體結構，黑色羽翼，9:16 完整全身包含雙腳，右上角金色角色名稱、FALLEN ANGEL 及專屬 motto。",
+      "width": 941,
+      "height": 1670,
+      "size_bytes": 2852331,
+      "original_sha256": "1653d171d031e65fb40e8ecc991f837b918bf12c74329da6a479aaa56ee2f9d6",
+      "image": "images/墮天使/Yuna (FFX-2).png",
+      "prompt_file": "images/墮天使/Yuna (FFX-2).md",
+      "category": "墮天使",
+      "output_sha256": "1653d171d031e65fb40e8ecc991f837b918bf12c74329da6a479aaa56ee2f9d6",
+      "prompt_sha256": "96f20fb3f3beb94147e388255ac0209ba590efc3e5a4b21e36826602b8cb5cf6",
+      "horizontal_mirror": false
+    },
+    {
+      "source_file_id": "file_00000000a908820bb9afdbfc20a3c36c",
+      "source_message_id": "5a701957-42b2-40cc-9018-87460838726a",
+      "prompt_message_id": "3a9e5851-1ec3-4689-87f5-3c6967973d82",
+      "title": "艾絲梅拉達：墮落天使人體藝術海報",
+      "source_prompt": "生成 10，沿用最新版暗黑墮落天使系列 V5.0 規格，成年角色，無光環、無裙擺，超寫實真人肌膚、自然細微毛孔及精緻五官，獨立姿勢與鏡頭，避免重複跪姿、仰頭及托頭姿勢，正確人體結構，黑色羽翼，9:16 完整全身包含雙腳，右上角金色角色名稱、FALLEN ANGEL 及專屬 motto。",
+      "width": 941,
+      "height": 1672,
+      "size_bytes": 2770978,
+      "original_sha256": "afd223700c2f09d3e138b092bf2515be9f7f555ed01529049cbf94aaee7664e9",
+      "image": "images/墮天使/Esmeralda.png",
+      "prompt_file": "images/墮天使/Esmeralda.md",
+      "category": "墮天使",
+      "output_sha256": "afd223700c2f09d3e138b092bf2515be9f7f555ed01529049cbf94aaee7664e9",
+      "prompt_sha256": "864c89c07ce1ffe2024bcf40f3931d1f9059a37efc5eb3951e520116cf1587f9",
+      "horizontal_mirror": false
+    },
+    {
+      "source_file_id": "file_00000000a8f081f887d0e2420122b7f6",
+      "source_message_id": "dbc2b987-39b9-4db2-be0b-14ff330a599f",
+      "prompt_message_id": "dc5fda8f-186f-4ecc-87b7-af4efcecb72b",
+      "title": "梅加拉：暮光墮天使",
+      "source_prompt": "生成 Megara，沿用最新版暗黑墮落天使系列 V5.0 規格，成年角色，無光環、無裙擺，超寫實真人肌膚、自然細微毛孔及精緻五官，獨立姿勢與鏡頭，避免重複跪姿、仰頭及托頭姿勢，正確人體結構，黑色羽翼，9:16 完整全身包含雙腳，右上角金色角色名稱、FALLEN ANGEL 及專屬 motto。",
+      "width": 941,
+      "height": 1671,
+      "size_bytes": 2695813,
+      "original_sha256": "2574fd90b1dc0fca4b9e60aa5f050b4988dade2b4bdddddbdc6203a1c679dbf7",
+      "image": "images/墮天使/Megara.png",
+      "prompt_file": "images/墮天使/Megara.md",
+      "category": "墮天使",
+      "output_sha256": "2574fd90b1dc0fca4b9e60aa5f050b4988dade2b4bdddddbdc6203a1c679dbf7",
+      "prompt_sha256": "3dc7da984cdf03f10c43fa14c0c1c1d3ac0e6dc83a28913bff1695c35b96a158",
+      "horizontal_mirror": false
+    },
+    {
+      "source_file_id": "file_00000000d8908246a8bdaa93376dfc62",
+      "source_message_id": "511741bf-411e-4e73-a606-ac7696c2da06",
+      "prompt_message_id": "1d6ef7e0-aaa8-4320-800c-a3eef7abdac7",
+      "title": "蛇后降臨：墮落天使人體藝術海報",
+      "source_prompt": "生成 Boa Hancock，沿用最新版暗黑墮落天使系列 V5.0 規格，成年角色，無光環、無裙擺，超寫實真人肌膚、自然細微毛孔及精緻五官，獨立姿勢與鏡頭，避免重複跪姿、仰頭及托頭姿勢，正確人體結構，黑色羽翼，9:16 完整全身包含雙腳，右上角金色角色名稱、FALLEN ANGEL 及專屬 motto。",
+      "width": 941,
+      "height": 1670,
+      "size_bytes": 2688928,
+      "original_sha256": "003d0e4f75c000f7ce731bab7476c01400e7183277292811b00fee5304a140b4",
+      "image": "images/墮天使/Boa Hancock.png",
+      "prompt_file": "images/墮天使/Boa Hancock.md",
+      "category": "墮天使",
+      "output_sha256": "003d0e4f75c000f7ce731bab7476c01400e7183277292811b00fee5304a140b4",
+      "prompt_sha256": "d391b8e61d383c39376e5f180761a65e794641c08ba2fd79c9abd9c3d1954e5b",
+      "horizontal_mirror": false
+    }
+  ],
+  "skipped_duplicates": []
+}

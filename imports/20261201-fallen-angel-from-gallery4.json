@@ -69,8 +69,8 @@
     {
       "source_file_id": "file_0000000071dc8211aa2b7c30d3ad9661",
       "source_gallery4_path": "images/墮天使/Ariel-02.png",
-      "image": "images/墮天使/Ariel.png",
-      "prompt_file": "images/墮天使/Ariel.md",
+      "image": "images/墮天使/Ariel-01.png",
+      "prompt_file": "images/墮天使/Ariel-01.md",
       "category": "墮天使",
       "width": 941,
       "height": 1670,
@@ -143,8 +143,8 @@
     {
       "source_file_id": "file_0000000032cc81fab1b7d6ab2479f246",
       "source_gallery4_path": "images/墮天使/Aurora.png",
-      "image": "images/墮天使/Aurora.png",
-      "prompt_file": "images/墮天使/Aurora.md",
+      "image": "images/墮天使/Aurora-01.png",
+      "prompt_file": "images/墮天使/Aurora-01.md",
       "category": "墮天使",
       "width": 940,
       "height": 1672,
@@ -152,7 +152,9 @@
       "original_sha256": "29ed211f09f7a17f85dcbb279e3c155fb60c49a491dc17cc2fa91fa6bbd6a80c",
       "output_sha256": "29ed211f09f7a17f85dcbb279e3c155fb60c49a491dc17cc2fa91fa6bbd6a80c",
       "prompt_sha256": "d218770903fbe6fceebbe9c2e32c928bb8705a6361c471b6f6a1e4f35641c692",
-      "horizontal_mirror": false
+      "horizontal_mirror": false,
+      "image_at_import": "images/墮天使/Aurora.png",
+      "prompt_file_at_import": "images/墮天使/Aurora.md"
     },
     {
       "source_file_id": "file_000000001ff081fa9e925a7612b74360",

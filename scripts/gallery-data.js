@@ -168,6 +168,14 @@ window.__GALLERY_IMAGES__ = [
     "height": 1672
   },
   {
+    "category": "墮天使",
+    "src": "images/墮天使/Anna-02.png",
+    "hasDescription": true,
+    "title": "Anna-02",
+    "width": 941,
+    "height": 1672
+  },
+  {
     "category": "漫服",
     "src": "images/漫服/37C_シャンプー-04.png",
     "hasDescription": true,
@@ -600,6 +608,22 @@ window.__GALLERY_IMAGES__ = [
     "height": 1672
   },
   {
+    "category": "墮天使",
+    "src": "images/墮天使/Boa Hancock.png",
+    "hasDescription": true,
+    "title": "Boa Hancock",
+    "width": 941,
+    "height": 1670
+  },
+  {
+    "category": "墮天使",
+    "src": "images/墮天使/Megara.png",
+    "hasDescription": true,
+    "title": "Megara",
+    "width": 941,
+    "height": 1671
+  },
+  {
     "category": "漫服",
     "src": "images/漫服/59C_鹿目まどか-01.png",
     "hasDescription": true,
@@ -936,6 +960,14 @@ window.__GALLERY_IMAGES__ = [
     "height": 1672
   },
   {
+    "category": "墮天使",
+    "src": "images/墮天使/Elsa.png",
+    "hasDescription": true,
+    "title": "Elsa",
+    "width": 941,
+    "height": 1670
+  },
+  {
     "category": "故事2",
     "src": "images/故事2/069B_劇院開演前.png",
     "hasDescription": true,
@@ -1206,6 +1238,14 @@ window.__GALLERY_IMAGES__ = [
     "title": "19A_ヒカリ-02",
     "width": 941,
     "height": 1672
+  },
+  {
+    "category": "墮天使",
+    "src": "images/墮天使/Aurora-02.png",
+    "hasDescription": true,
+    "title": "Aurora-02",
+    "width": 942,
+    "height": 1670
   },
   {
     "category": "構圖",
@@ -1568,14 +1608,6 @@ window.__GALLERY_IMAGES__ = [
     "height": 1670
   },
   {
-    "category": "墮天使",
-    "src": "images/墮天使/Aurora.png",
-    "hasDescription": true,
-    "title": "Aurora",
-    "width": 940,
-    "height": 1672
-  },
-  {
     "category": "漫服",
     "src": "images/漫服/35C_峰不二子-02.png",
     "hasDescription": true,
@@ -1686,6 +1718,14 @@ window.__GALLERY_IMAGES__ = [
     "title": "092A_鋼筆店的紫色筆記",
     "width": 942,
     "height": 1670
+  },
+  {
+    "category": "墮天使",
+    "src": "images/墮天使/Kochou Shinobu.png",
+    "hasDescription": true,
+    "title": "Kochou Shinobu",
+    "width": 941,
+    "height": 1671
   },
   {
     "category": "性感",
@@ -1840,6 +1880,14 @@ window.__GALLERY_IMAGES__ = [
     "height": 1672
   },
   {
+    "category": "墮天使",
+    "src": "images/墮天使/Rumi.png",
+    "hasDescription": true,
+    "title": "Rumi",
+    "width": 941,
+    "height": 1671
+  },
+  {
     "category": "無重力",
     "src": "images/無重力/側身屈膝伸手-01.png",
     "hasDescription": true,
@@ -1878,6 +1926,22 @@ window.__GALLERY_IMAGES__ = [
     "title": "032A_藝術影院的候場",
     "width": 942,
     "height": 1670
+  },
+  {
+    "category": "墮天使",
+    "src": "images/墮天使/Aurora-01.png",
+    "hasDescription": true,
+    "title": "Aurora-01",
+    "width": 940,
+    "height": 1672
+  },
+  {
+    "category": "墮天使",
+    "src": "images/墮天使/Ariel-02.png",
+    "hasDescription": true,
+    "title": "Ariel-02",
+    "width": 941,
+    "height": 1672
   },
   {
     "category": "自動",
@@ -2392,6 +2456,14 @@ window.__GALLERY_IMAGES__ = [
     "height": 1670
   },
   {
+    "category": "墮天使",
+    "src": "images/墮天使/Anna-01.png",
+    "hasDescription": true,
+    "title": "Anna-01",
+    "width": 941,
+    "height": 1672
+  },
+  {
     "category": "無重力",
     "src": "images/無重力/屈膝伸手撫耳-02.png",
     "hasDescription": true,
@@ -2904,6 +2976,14 @@ window.__GALLERY_IMAGES__ = [
     "height": 1672
   },
   {
+    "category": "墮天使",
+    "src": "images/墮天使/Android 18 — Lazuli.png",
+    "hasDescription": true,
+    "title": "Android 18 — Lazuli",
+    "width": 941,
+    "height": 1672
+  },
+  {
     "category": "動漫全",
     "src": "images/動漫全/45B_Nico Robin-01.png",
     "hasDescription": true,
@@ -3014,6 +3094,14 @@ window.__GALLERY_IMAGES__ = [
     "title": "後仰雙手扶頭-02",
     "width": 941,
     "height": 1672
+  },
+  {
+    "category": "墮天使",
+    "src": "images/墮天使/Ariel-01.png",
+    "hasDescription": true,
+    "title": "Ariel-01",
+    "width": 941,
+    "height": 1670
   },
   {
     "category": "動漫全",
@@ -3640,14 +3728,6 @@ window.__GALLERY_IMAGES__ = [
     "height": 1670
   },
   {
-    "category": "墮天使",
-    "src": "images/墮天使/Ariel.png",
-    "hasDescription": true,
-    "title": "Ariel",
-    "width": 941,
-    "height": 1670
-  },
-  {
     "category": "故事",
     "src": "images/故事/137A_紙花裝置的長廊.png",
     "hasDescription": true,
@@ -3670,6 +3750,14 @@ window.__GALLERY_IMAGES__ = [
     "title": "130A_溫室咖啡的午後",
     "width": 941,
     "height": 1671
+  },
+  {
+    "category": "墮天使",
+    "src": "images/墮天使/Tiana.png",
+    "hasDescription": true,
+    "title": "Tiana",
+    "width": 941,
+    "height": 1672
   },
   {
     "category": "漫服",
@@ -5648,6 +5736,14 @@ window.__GALLERY_IMAGES__ = [
     "height": 1670
   },
   {
+    "category": "墮天使",
+    "src": "images/墮天使/Mitsuri Kanroji-02.png",
+    "hasDescription": true,
+    "title": "Mitsuri Kanroji-02",
+    "width": 941,
+    "height": 1672
+  },
+  {
     "category": "動漫",
     "src": "images/動漫/59A_鹿目まどか-02.png",
     "hasDescription": true,
@@ -6224,6 +6320,14 @@ window.__GALLERY_IMAGES__ = [
     "height": 1670
   },
   {
+    "category": "墮天使",
+    "src": "images/墮天使/Mai Shiranui-02.png",
+    "hasDescription": true,
+    "title": "Mai Shiranui-02",
+    "width": 941,
+    "height": 1672
+  },
+  {
     "category": "漫服",
     "src": "images/漫服/43C_ブルマ-02.png",
     "hasDescription": true,
@@ -6302,6 +6406,14 @@ window.__GALLERY_IMAGES__ = [
     "title": "118A_當代水墨展的停留",
     "width": 942,
     "height": 1670
+  },
+  {
+    "category": "墮天使",
+    "src": "images/墮天使/Esmeralda.png",
+    "hasDescription": true,
+    "title": "Esmeralda",
+    "width": 941,
+    "height": 1672
   },
   {
     "category": "漫服",
@@ -6768,6 +6880,14 @@ window.__GALLERY_IMAGES__ = [
     "height": 1671
   },
   {
+    "category": "墮天使",
+    "src": "images/墮天使/Tifa Lockhart.png",
+    "hasDescription": true,
+    "title": "Tifa Lockhart",
+    "width": 941,
+    "height": 1672
+  },
+  {
     "category": "漫服",
     "src": "images/漫服/54C_日暮かごめ-01.png",
     "hasDescription": true,
@@ -6804,6 +6924,14 @@ window.__GALLERY_IMAGES__ = [
     "src": "images/無重力/單腿後屈展臂-01.png",
     "hasDescription": true,
     "title": "單腿後屈展臂-01",
+    "width": 941,
+    "height": 1671
+  },
+  {
+    "category": "墮天使",
+    "src": "images/墮天使/Mitsuri Kanroji-01.png",
+    "hasDescription": true,
+    "title": "Mitsuri Kanroji-01",
     "width": 941,
     "height": 1671
   },
@@ -7366,6 +7494,14 @@ window.__GALLERY_IMAGES__ = [
     "title": "花瓣紙藝的工作室-01",
     "width": 942,
     "height": 1670
+  },
+  {
+    "category": "墮天使",
+    "src": "images/墮天使/Chun-Li-01.png",
+    "hasDescription": true,
+    "title": "Chun-Li-01",
+    "width": 941,
+    "height": 1672
   },
   {
     "category": "漫服",
@@ -8576,6 +8712,14 @@ window.__GALLERY_IMAGES__ = [
     "height": 1670
   },
   {
+    "category": "墮天使",
+    "src": "images/墮天使/Raya.png",
+    "hasDescription": true,
+    "title": "Raya",
+    "width": 941,
+    "height": 1671
+  },
+  {
     "category": "動漫全",
     "src": "images/動漫全/30B_明日香-01.png",
     "hasDescription": true,
@@ -8830,6 +8974,14 @@ window.__GALLERY_IMAGES__ = [
     "title": "072A_壁畫街區的漫遊",
     "width": 941,
     "height": 1672
+  },
+  {
+    "category": "墮天使",
+    "src": "images/墮天使/Nami.png",
+    "hasDescription": true,
+    "title": "Nami",
+    "width": 942,
+    "height": 1670
   },
   {
     "category": "動漫全",
@@ -9150,6 +9302,14 @@ window.__GALLERY_IMAGES__ = [
     "title": "黑水晶音樂廳-01",
     "width": 941,
     "height": 1670
+  },
+  {
+    "category": "墮天使",
+    "src": "images/墮天使/Chun-Li-02.png",
+    "hasDescription": true,
+    "title": "Chun-Li-02",
+    "width": 941,
+    "height": 1671
   },
   {
     "category": "漫服",
@@ -9488,6 +9648,14 @@ window.__GALLERY_IMAGES__ = [
     "height": 1672
   },
   {
+    "category": "墮天使",
+    "src": "images/墮天使/Aerith Gainsborough.png",
+    "hasDescription": true,
+    "title": "Aerith Gainsborough",
+    "width": 941,
+    "height": 1670
+  },
+  {
     "category": "故事2",
     "src": "images/故事2/045B_電車站的輕快日常.png",
     "hasDescription": true,
@@ -9760,6 +9928,14 @@ window.__GALLERY_IMAGES__ = [
     "height": 1670
   },
   {
+    "category": "墮天使",
+    "src": "images/墮天使/Nico Robin.png",
+    "hasDescription": true,
+    "title": "Nico Robin",
+    "width": 941,
+    "height": 1672
+  },
+  {
     "category": "性感",
     "src": "images/性感/深V短上衣+高腰短裙-01.png",
     "hasDescription": true,
@@ -9942,6 +10118,14 @@ window.__GALLERY_IMAGES__ = [
     "title": "10C_あやね-03",
     "width": 941,
     "height": 1672
+  },
+  {
+    "category": "墮天使",
+    "src": "images/墮天使/Yuna (FFX-2).png",
+    "hasDescription": true,
+    "title": "Yuna (FFX-2)",
+    "width": 941,
+    "height": 1670
   },
   {
     "category": "漫服",
@@ -11688,6 +11872,14 @@ window.__GALLERY_IMAGES__ = [
     "height": 1671
   },
   {
+    "category": "墮天使",
+    "src": "images/墮天使/Maleficent.png",
+    "hasDescription": true,
+    "title": "Maleficent",
+    "width": 941,
+    "height": 1672
+  },
+  {
     "category": "漫服",
     "src": "images/漫服/27C_エルザ・スカーレット-04.png",
     "hasDescription": true,
@@ -11884,6 +12076,14 @@ window.__GALLERY_IMAGES__ = [
     "src": "images/動漫/53A_神楽_犬夜叉-01.png",
     "hasDescription": true,
     "title": "53A_神楽_犬夜叉-01",
+    "width": 941,
+    "height": 1672
+  },
+  {
+    "category": "墮天使",
+    "src": "images/墮天使/Mai Shiranui-01.png",
+    "hasDescription": true,
+    "title": "Mai Shiranui-01",
     "width": 941,
     "height": 1672
   },

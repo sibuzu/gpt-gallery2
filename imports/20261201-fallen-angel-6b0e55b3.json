@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-01",
+  "imported_at": "2026-12-01T13:08:12+08:00",
+  "category": "墮天使",
+  "task_id": "t_c6953a6b6bd0489e9a1b",
+  "source_share_id": "6b0e55b3-8b7c-83ec-b1ea-c7a63f85af1e",
+  "overlap_boundary": {
+    "source_file_id": "file_0000000048ac81f8b6bb926b91c7e2a3",
+    "existing_image": "images/墮天使/Elsa.png",
+    "sha256": "481050e8678ecb534e1d76e877b7de976207035366acaba509d7348762e87d70"
+  },
+  "image_handling": "Original PNG bytes and dimensions preserved without mirroring. Scanned backward and stopped at the first known source file ID.",
+  "prompt_handling": "Standalone prompt integrates the conversation with the depicted role. The original request is recorded in source_prompt.",
+  "summary": {
+    "source_images_after_overlap": 4,
+    "added": 4,
+    "skipped_duplicates": 0,
+    "same_prompt_image_comparisons": 0
+  },
+  "renamed_existing": [
+    {
+      "image_before": "images/墮天使/Mai Shiranui.png",
+      "image_after": "images/墮天使/Mai Shiranui-01.png",
+      "prompt_before": "images/墮天使/Mai Shiranui.md",
+      "prompt_after": "images/墮天使/Mai Shiranui-01.md",
+      "image_sha256": "fbd9ee390d2b7251db0d375a33ed8fc2cef732417640013454d0c1bd342525ca",
+      "prompt_sha256": "59c17929b75873ba1326d57f113dc19d11e0c976dd073386ef427ee197186545"
+    }
+  ],
+  "images": [
+    {
+      "source_file_id": "file_0000000073048211a15fa505efc50164",
+      "source_message_id": "2f7dad17-7e33-414e-bb41-0a0254618aab",
+      "prompt_message_id": "c786c1d2-fb1c-49da-99ac-2b069a1255d5",
+      "title": "墜翼天使：拉茲莉人體藝術海報",
+      "source_prompt": "生成 Android 18 — Lazuli，沿用最新版暗黑墮落天使系列 V5.0 規格，成年角色，無光環、無裙擺，超寫實真人肌膚、自然細微毛孔及精緻五官，獨立姿勢與鏡頭，避免重複跪姿、仰頭及托頭姿勢，正確人體結構，黑色羽翼，9:16 完整全身包含雙腳，右上角金色角色名稱、FALLEN ANGEL 及專屬 motto。",
+      "width": 941,
+      "height": 1672,
+      "size_bytes": 2718667,
+      "original_sha256": "3647e3dda8fb81376c68380c59b8f9d97088900722d794bcfb35b04ea951a196",
+      "image": "images/墮天使/Android 18 — Lazuli.png",
+      "prompt_file": "images/墮天使/Android 18 — Lazuli.md",
+      "category": "墮天使",
+      "output_sha256": "3647e3dda8fb81376c68380c59b8f9d97088900722d794bcfb35b04ea951a196",
+      "prompt_sha256": "d4fe9adee2d32c8be4879891fd6ace08834f306628723fcd83313f763e1a5439",
+      "horizontal_mirror": false
+    },
+    {
+      "source_file_id": "file_00000000ada882119a63979cfcfe23a9",
+      "source_message_id": "8ebb54de-fa2f-4d5a-ad15-49627d02cf66",
+      "prompt_message_id": "0d8fb3bd-64d2-4562-a588-e29ffcd0d77e",
+      "title": "不知火舞：墮天使之焰",
+      "source_prompt": "生成 6，沿用最新版暗黑墮落天使系列 V5.0 規格，無光環、無裙擺，超寫實真人肌膚、自然細微毛孔及精緻五官，獨立姿勢與鏡頭，正確人體結構，黑色羽翼，9:16 完整全身包含雙腳，右上角金色角色名稱、FALLEN ANGEL 及專屬 motto。",
+      "width": 941,
+      "height": 1672,
+      "size_bytes": 2868458,
+      "original_sha256": "4cf879b52c19874664ac0799d4973b7ac63a43263898da7d3ebeb96279f9bb68",
+      "image": "images/墮天使/Mai Shiranui-02.png",
+      "prompt_file": "images/墮天使/Mai Shiranui-02.md",
+      "category": "墮天使",
+      "output_sha256": "4cf879b52c19874664ac0799d4973b7ac63a43263898da7d3ebeb96279f9bb68",
+      "prompt_sha256": "581484bca1d8ad0c33bd8f4a9c8f9c15e4bf2083e03e69646240690b2244de0c",
+      "horizontal_mirror": false,
+      "requested_roster_number": 6,
+      "number_resolves_to": "Raya",
+      "depicted_character": "Mai Shiranui"
+    },
+    {
+      "source_file_id": "file_00000000d83c81fa996189314d531232",
+      "source_message_id": "09805be5-105f-4f53-89c0-cf67aa938c2a",
+      "prompt_message_id": "13f760d3-f571-43b1-bd8c-5349325d90f5",
+      "title": "蒂安娜：翡翠堕天使之夜",
+      "source_prompt": "生成 5. Tiana，沿用最新版暗黑墮落天使系列 V5.0 規格，無光環、無裙擺，超寫實真人肌膚、自然細微毛孔及精緻五官，獨立姿勢與鏡頭，非重覆站姿，正確人體結構，黑色羽翼，9:16 完整全身包含雙腳，右上角金色角色名稱、FALLEN ANGEL 及專屬 motto。",
+      "width": 941,
+      "height": 1672,
+      "size_bytes": 2915699,
+      "original_sha256": "c9b89fb4a949c19bd7dc07849669d30fb5627c28e1ba3c65fead4e61c47e2349",
+      "image": "images/墮天使/Tiana.png",
+      "prompt_file": "images/墮天使/Tiana.md",
+      "category": "墮天使",
+      "output_sha256": "c9b89fb4a949c19bd7dc07849669d30fb5627c28e1ba3c65fead4e61c47e2349",
+      "prompt_sha256": "2f87ef0a4bcd9c317255a2da63f447a3fc8d39d9801f579b8218c014f7fd2008",
+      "horizontal_mirror": false
+    },
+    {
+      "source_file_id": "file_00000000106c820b8bae503ff4d6c8e7",
+      "source_message_id": "6238d6d0-540d-4e79-90f0-f9c1da8c33df",
+      "prompt_message_id": "a42ffe12-f84d-464a-9512-a9ae6e36b90e",
+      "title": "安娜的冰雪墮天使之夜",
+      "source_prompt": "生成 6. Anna，沿用最新版暗黑墮落天使系列 V5.0 規格，無光環、無裙擺，超寫實真人肌膚、自然細微毛孔及精緻五官，獨立非重覆姿勢與鏡頭，正確人體結構，黑色羽翼，9:16 完整全身包含雙腳，右上角金色角色名稱、FALLEN ANGEL 及專屬 motto。",
+      "width": 941,
+      "height": 1672,
+      "size_bytes": 3103377,
+      "original_sha256": "ca7a61600a3eac05a5c0038aaeff29d2acf7e2d5322b163131b7c50c206d45ce",
+      "image": "images/墮天使/Anna-01.png",
+      "prompt_file": "images/墮天使/Anna-01.md",
+      "category": "墮天使",
+      "output_sha256": "ca7a61600a3eac05a5c0038aaeff29d2acf7e2d5322b163131b7c50c206d45ce",
+      "prompt_sha256": "3c83d25732504a2bd5967c24c7f88436efafc699ecd1e3761b2f7641b1721c81",
+      "horizontal_mirror": false,
+      "requested_roster_number": 6,
+      "number_resolves_to": "Raya",
+      "depicted_character": "Anna",
+      "image_at_import": "images/墮天使/Anna.png",
+      "prompt_file_at_import": "images/墮天使/Anna.md"
+    }
+  ],
+  "skipped_duplicates": []
+}

@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-01",
+  "imported_at": "2026-12-01T12:59:46+08:00",
+  "category": "墮天使",
+  "task_id": "t_87cd3a74c1de4498a2cb",
+  "source_share_id": "6b0e53c2-e4d4-83ee-9eee-2eedbdfafad1",
+  "overlap_boundary": {
+    "source_file_id": "file_00000000304c81fa905e78b92e17861d",
+    "existing_image": "images/墮天使/Ariel-02.png",
+    "sha256": "fe550a9623b0064afa54cfec0662305cf9ffa2863fa3270462a16f9674e7178f"
+  },
+  "image_handling": "Original PNG bytes and dimensions preserved without mirroring. Scanned backward and stopped at the first known source file ID.",
+  "prompt_handling": "Standalone prompt integrates the conversation with the depicted role. The original request is recorded in source_prompt.",
+  "summary": {
+    "source_images_after_overlap": 2,
+    "added": 2,
+    "skipped_duplicates": 0,
+    "same_prompt_image_comparisons": 0
+  },
+  "images": [
+    {
+      "source_file_id": "file_0000000040b08211be589313e7788d31",
+      "source_message_id": "3d3acdea-396f-44d4-81ee-d3fd77316c6b",
+      "prompt_message_id": "90da32e6-7ca3-448c-b7a8-2bc8d89d9300",
+      "title": "雨林遺跡中的墮落天使戰士",
+      "source_prompt": "生成 Raya，沿用最新版暗黑墮落天使系列 V5.0 規格，成年角色，無光環、無裙擺，超寫實真人肌膚、自然細微毛孔及精緻五官，獨立姿勢與鏡頭，避免重複跪姿、仰頭及托頭姿勢，正確人體結構，黑色羽翼，9:16 完整全身包含雙腳，右上角金色角色名稱、FALLEN ANGEL 及專屬 motto。",
+      "width": 941,
+      "height": 1671,
+      "size_bytes": 2824766,
+      "original_sha256": "7d0323fccdd4f33ac2498471ff5ebe2caf2b23b4eb4bba7353c882d6be8dd451",
+      "image": "images/墮天使/Raya.png",
+      "prompt_file": "images/墮天使/Raya.md",
+      "category": "墮天使",
+      "output_sha256": "7d0323fccdd4f33ac2498471ff5ebe2caf2b23b4eb4bba7353c882d6be8dd451",
+      "prompt_sha256": "8c5bf1799e23b0f3830744630073475c8c4313914c2be9910984e123694d1b50",
+      "horizontal_mirror": false
+    },
+    {
+      "source_file_id": "file_0000000048ac81f8b6bb926b91c7e2a3",
+      "source_message_id": "abd45063-6be3-4001-b5e2-c1747d181bdb",
+      "prompt_message_id": "7b1116f5-d54c-4c66-81b8-c5bdeeb05198",
+      "title": "冰霜墮天使艾莎",
+      "source_prompt": "生成 Elsa，沿用最新版暗黑墮落天使系列 V5.0 規格，成年角色，無光環、無裙擺，超寫實真人肌膚、自然細微毛孔及精緻五官，獨立姿勢與鏡頭，避免重複跪姿、仰頭及托頭姿勢，正確人體結構，黑色羽翼，9:16 完整全身包含雙腳，右上角金色角色名稱、FALLEN ANGEL 及專屬 motto。",
+      "width": 941,
+      "height": 1670,
+      "size_bytes": 2856277,
+      "original_sha256": "481050e8678ecb534e1d76e877b7de976207035366acaba509d7348762e87d70",
+      "image": "images/墮天使/Elsa.png",
+      "prompt_file": "images/墮天使/Elsa.md",
+      "category": "墮天使",
+      "output_sha256": "481050e8678ecb534e1d76e877b7de976207035366acaba509d7348762e87d70",
+      "prompt_sha256": "e7b565b9f56c14c6572dc89021e03a0b968492680a29b943903803054c572a4a",
+      "horizontal_mirror": false
+    }
+  ],
+  "skipped_duplicates": []
+}

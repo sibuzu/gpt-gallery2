@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-01",
+  "imported_at": "2026-12-01T13:13:22+08:00",
+  "category": "墮天使",
+  "task_id": "t_202668a56dbf4bddaaa0",
+  "source_share_id": "6b0e56e1-4e34-83e8-bc23-dd1e828ed9df",
+  "overlap_boundary": {
+    "source_file_id": "file_0000000073048211a15fa505efc50164",
+    "existing_image": "images/墮天使/Android 18 — Lazuli.png",
+    "sha256": "3647e3dda8fb81376c68380c59b8f9d97088900722d794bcfb35b04ea951a196"
+  },
+  "image_handling": "Original PNG bytes and dimensions preserved without mirroring. Scanned backward and stopped at the first known source file ID.",
+  "prompt_handling": "Standalone prompt integrates the conversation with the depicted role. The original request is recorded in source_prompt.",
+  "summary": {
+    "source_images_after_overlap": 3,
+    "added": 3,
+    "skipped_duplicates": 0,
+    "same_prompt_image_comparisons": 1
+  },
+  "renamed_existing": [
+    {
+      "image_before": "images/墮天使/Anna.png",
+      "image_after": "images/墮天使/Anna-01.png",
+      "prompt_before": "images/墮天使/Anna.md",
+      "prompt_after": "images/墮天使/Anna-01.md",
+      "image_sha256": "ca7a61600a3eac05a5c0038aaeff29d2acf7e2d5322b163131b7c50c206d45ce",
+      "prompt_sha256": "3c83d25732504a2bd5967c24c7f88436efafc699ecd1e3761b2f7641b1721c81"
+    },
+    {
+      "image_before": "images/墮天使/Chun-Li.png",
+      "image_after": "images/墮天使/Chun-Li-01.png",
+      "prompt_before": "images/墮天使/Chun-Li.md",
+      "prompt_after": "images/墮天使/Chun-Li-01.md",
+      "image_sha256": "ec08b8e8029e733c89a2be96bedf4ab864a04595d4aa5b516632770c4194367b",
+      "prompt_sha256": "1e7abc8093b21e8a86eacff64d17c24c21db5341ed8507d46808a992aa0f44d1"
+    }
+  ],
+  "images": [
+    {
+      "source_file_id": "file_0000000075a8821196f168f65b54d069",
+      "source_message_id": "eefdcb87-a5c4-4e0a-989b-c78d5c76126d",
+      "prompt_message_id": "e482a18d-bf16-47af-a679-8beac39ed502",
+      "title": "冰雪城堡中的墮天使安娜",
+      "source_prompt": "生成 6. Anna，沿用最新版暗黑墮落天使系列 V5.0 規格，無光環、無裙擺，超寫實真人肌膚、自然細微毛孔及精緻五官，獨立非重覆姿勢與鏡頭，正確人體結構，黑色羽翼，9:16 完整全身包含雙腳，右上角金色角色名稱、FALLEN ANGEL 及專屬 motto。",
+      "width": 941,
+      "height": 1672,
+      "size_bytes": 2791533,
+      "original_sha256": "5f2e9f2abafabb22e02db2538eacfb2761b13355dd3be860682fefaed1b0a1dc",
+      "image": "images/墮天使/Anna-02.png",
+      "prompt_file": "images/墮天使/Anna-02.md",
+      "category": "墮天使",
+      "output_sha256": "5f2e9f2abafabb22e02db2538eacfb2761b13355dd3be860682fefaed1b0a1dc",
+      "prompt_sha256": "2f7c87aef763c0ac904ad08cdc7394033bb367f3024b12b9d52a640f602b94fa",
+      "horizontal_mirror": false,
+      "requested_roster_number": 6,
+      "number_resolves_to": "Raya",
+      "depicted_character": "Anna"
+    },
+    {
+      "source_file_id": "file_00000000fde48211b4486bc899adc2cc",
+      "source_message_id": "76a6f9aa-10e1-4471-ae8e-a26365b492a3",
+      "prompt_message_id": "10462130-109c-422a-b712-ffc29f68cdb5",
+      "title": "春麗墮天使：月夜古寺之戰",
+      "source_prompt": "生成 Chun-Li，沿用最新版暗黑墮落天使系列 V5.0 規格，無光環、無裙擺，超寫實真人肌膚、自然細微毛孔及精緻五官，獨立非重覆姿勢與鏡頭，正確人體結構，黑色羽翼，9:16 完整全身包含雙腳，右上角金色角色名稱、FALLEN ANGEL 及專屬 motto。",
+      "width": 941,
+      "height": 1671,
+      "size_bytes": 2807618,
+      "original_sha256": "dcb31306a74cd6a7a03c28c74a0d6e4d5614bdd819ff743603e4ad508104fc20",
+      "image": "images/墮天使/Chun-Li-02.png",
+      "prompt_file": "images/墮天使/Chun-Li-02.md",
+      "category": "墮天使",
+      "output_sha256": "dcb31306a74cd6a7a03c28c74a0d6e4d5614bdd819ff743603e4ad508104fc20",
+      "prompt_sha256": "3e1a2b5dbf1616491f7c66b216a78c550a6b1b9ce364f4282a6bcb5cc82532d8",
+      "horizontal_mirror": false
+    },
+    {
+      "source_file_id": "file_00000000df78820c935f19eea84c99f4",
+      "source_message_id": "5ce00d04-4eb9-46cc-99b7-4c79f3ae7520",
+      "prompt_message_id": "fab11c34-fc46-414a-8cd5-60e78d99de1f",
+      "title": "魔女幻境：墮落天使人體藝術海報",
+      "source_prompt": "生成 Maleficent，沿用最新版暗黑墮落天使系列 V5.0 規格，無光環、無裙擺，超寫實真人肌膚、自然細微毛孔及精緻五官，獨立非重覆姿勢與鏡頭，正確人體結構，黑色羽翼，9:16 完整全身包含雙腳，右上角金色角色名稱、FALLEN ANGEL 及專屬 motto。",
+      "width": 941,
+      "height": 1672,
+      "size_bytes": 2700495,
+      "original_sha256": "a46d7830b86c7035fb672329ed7909b3b5ce0d595d535e26ffae963a9902324d",
+      "image": "images/墮天使/Maleficent.png",
+      "prompt_file": "images/墮天使/Maleficent.md",
+      "category": "墮天使",
+      "output_sha256": "a46d7830b86c7035fb672329ed7909b3b5ce0d595d535e26ffae963a9902324d",
+      "prompt_sha256": "d723af8332a6c92be95389b59608af1f5e1fab58e003063e06c71164361b474c",
+      "horizontal_mirror": false
+    }
+  ],
+  "skipped_duplicates": []
+}

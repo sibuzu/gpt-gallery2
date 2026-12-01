@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-01",
+  "imported_at": "2026-12-01T12:59:46+08:00",
+  "category": "墮天使",
+  "task_id": "t_87cd3a74c1de4498a2cb",
+  "source_share_id": "6b0e5366-4b74-83ee-97d3-6e0a68588a8b",
+  "overlap_boundary": {
+    "source_file_id": "file_000000008e58820ba5944ec864ae339b",
+    "existing_image": "images/墮天使/Tifa Lockhart.png",
+    "sha256": "bb5a65e1ae498ac2f58fd7cb30a101ed4eb8cb5eff240fb1e236d675f2dd61f3"
+  },
+  "image_handling": "Original PNG bytes and dimensions preserved without mirroring. Scanned backward and stopped at the first known source file ID.",
+  "prompt_handling": "Standalone prompt integrates the conversation with the depicted role. The original request is recorded in source_prompt.",
+  "summary": {
+    "source_images_after_overlap": 1,
+    "added": 1,
+    "skipped_duplicates": 0,
+    "same_prompt_image_comparisons": 0
+  },
+  "images": [
+    {
+      "source_file_id": "file_00000000304c81fa905e78b92e17861d",
+      "source_message_id": "19262db8-cf2c-4e1c-a33c-858915ea2000",
+      "prompt_message_id": "ebf2274a-852a-4f6b-958f-ec9ded644935",
+      "title": "深海墮落天使：愛麗兒",
+      "source_prompt": "生成 5，沿用最新版暗黑墮落天使系列 V5.0 規格，成年角色，無光環、無裙擺，超寫實真人肌膚、自然細微毛孔及精緻五官，獨立姿勢與鏡頭，避免重複跪姿、仰頭及托頭姿勢，正確人體結構，黑色羽翼，9:16 完整全身包含雙腳，右上角金色角色名稱、FALLEN ANGEL 及專屬 motto。",
+      "width": 941,
+      "height": 1672,
+      "size_bytes": 3028887,
+      "original_sha256": "fe550a9623b0064afa54cfec0662305cf9ffa2863fa3270462a16f9674e7178f",
+      "image": "images/墮天使/Ariel-02.png",
+      "prompt_file": "images/墮天使/Ariel-02.md",
+      "category": "墮天使",
+      "output_sha256": "fe550a9623b0064afa54cfec0662305cf9ffa2863fa3270462a16f9674e7178f",
+      "prompt_sha256": "39b1849a505385f26e5adbc5d7e5f2a15c7d432a372f6bdac9ef644e852055c6",
+      "horizontal_mirror": false,
+      "requested_roster_number": 5,
+      "requested_roster_character": "Tiana",
+      "depicted_character": "Ariel"
+    }
+  ],
+  "skipped_duplicates": [],
+  "renamed_existing": [
+    {
+      "image_before": "images/墮天使/Ariel.png",
+      "image_after": "images/墮天使/Ariel-01.png",
+      "prompt_before": "images/墮天使/Ariel.md",
+      "prompt_after": "images/墮天使/Ariel-01.md",
+      "image_sha256": "312934ea4f25032bdde4e8e5c37ee4083a14cc24b78665ce3f702106da8affa7",
+      "prompt_sha256": "38bd5a86335c612c501d445ff79669e86a72f4867d91356a4c5a75ee19a33fff"
+    }
+  ]
+}
