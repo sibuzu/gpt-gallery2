@@ -60,7 +60,8 @@ function observeCardImages() {
     const DEFAULT_CATEGORY = "全部";
     const CATEGORY_STORAGE_KEY = "gpt-gallery2-active-category";
     const PAGE_SIZE = 40;
-    const categories = ["全部", "清新", "性感", "動漫", "故事", "故事2", "動漫全", "無重力", "自動", "構圖", "世界"];
+    const categories = ["全部", "清新", "性感", "動漫", "故事", "故事2", "動漫全", "無重力", "自動", "構圖", "世界", "墮天使"];
+    const ungroupedCategories = new Set(["無重力", "墮天使"]);
     let activeCategory = initialCategory();
     let currentImages = images;
     let currentGroups = [];
@@ -195,7 +196,7 @@ function observeCardImages() {
       }));
 
       for (const image of items) {
-        const key = image.category === "無重力" ? image.src : basenameKey(image.title || image.src);
+        const key = ungroupedCategories.has(image.category) ? image.src : basenameKey(image.title || image.src);
         if (!groups.has(key)) {
           groups.set(key, []);
         }
