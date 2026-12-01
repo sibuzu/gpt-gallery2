@@ -440,6 +440,14 @@ window.__GALLERY_IMAGES__ = [
     "height": 1670
   },
   {
+    "category": "墮天使",
+    "src": "images/墮天使/Snow White-02.png",
+    "hasDescription": true,
+    "title": "Snow White-02",
+    "width": 941,
+    "height": 1672
+  },
+  {
     "category": "故事",
     "src": "images/故事/105A_設計書展的線條.png",
     "hasDescription": true,
@@ -1112,6 +1120,14 @@ window.__GALLERY_IMAGES__ = [
     "height": 1670
   },
   {
+    "category": "墮天使",
+    "src": "images/墮天使/Snow White-01.png",
+    "hasDescription": true,
+    "title": "Snow White-01",
+    "width": 941,
+    "height": 1671
+  },
+  {
     "category": "漫服",
     "src": "images/漫服/64C_竈門禰豆子-03.png",
     "hasDescription": true,
@@ -1552,6 +1568,14 @@ window.__GALLERY_IMAGES__ = [
     "height": 1670
   },
   {
+    "category": "墮天使",
+    "src": "images/墮天使/Aurora.png",
+    "hasDescription": true,
+    "title": "Aurora",
+    "width": 940,
+    "height": 1672
+  },
+  {
     "category": "漫服",
     "src": "images/漫服/35C_峰不二子-02.png",
     "hasDescription": true,
@@ -1853,14 +1877,6 @@ window.__GALLERY_IMAGES__ = [
     "hasDescription": true,
     "title": "032A_藝術影院的候場",
     "width": 942,
-    "height": 1670
-  },
-  {
-    "category": "墮天使",
-    "src": "images/墮天使/Ariel-02.png",
-    "hasDescription": true,
-    "title": "Ariel-02",
-    "width": 941,
     "height": 1670
   },
   {
@@ -3624,6 +3640,14 @@ window.__GALLERY_IMAGES__ = [
     "height": 1670
   },
   {
+    "category": "墮天使",
+    "src": "images/墮天使/Ariel.png",
+    "hasDescription": true,
+    "title": "Ariel",
+    "width": 941,
+    "height": 1670
+  },
+  {
     "category": "故事",
     "src": "images/故事/137A_紙花裝置的長廊.png",
     "hasDescription": true,
@@ -4840,6 +4864,14 @@ window.__GALLERY_IMAGES__ = [
     "height": 1672
   },
   {
+    "category": "墮天使",
+    "src": "images/墮天使/Belle.png",
+    "hasDescription": true,
+    "title": "Belle",
+    "width": 941,
+    "height": 1670
+  },
+  {
     "category": "故事",
     "src": "images/故事/113A_曲面家飾店的淡黃.png",
     "hasDescription": true,
@@ -5304,6 +5336,14 @@ window.__GALLERY_IMAGES__ = [
     "height": 1670
   },
   {
+    "category": "墮天使",
+    "src": "images/墮天使/Rapunzel-03.png",
+    "hasDescription": true,
+    "title": "Rapunzel-03",
+    "width": 941,
+    "height": 1670
+  },
+  {
     "category": "構圖",
     "src": "images/構圖/無重力天空-05.png",
     "hasDescription": true,
@@ -5526,6 +5566,14 @@ window.__GALLERY_IMAGES__ = [
     "title": "12B_シェルミー-01",
     "width": 941,
     "height": 1670
+  },
+  {
+    "category": "墮天使",
+    "src": "images/墮天使/Pocahontas.png",
+    "hasDescription": true,
+    "title": "Pocahontas",
+    "width": 941,
+    "height": 1672
   },
   {
     "category": "構圖",
@@ -5956,6 +6004,14 @@ window.__GALLERY_IMAGES__ = [
     "src": "images/無重力/抬腿單手扶頭-01.png",
     "hasDescription": true,
     "title": "抬腿單手扶頭-01",
+    "width": 941,
+    "height": 1672
+  },
+  {
+    "category": "墮天使",
+    "src": "images/墮天使/Rapunzel-01.png",
+    "hasDescription": true,
+    "title": "Rapunzel-01",
     "width": 941,
     "height": 1672
   },
@@ -6508,6 +6564,14 @@ window.__GALLERY_IMAGES__ = [
     "src": "images/動漫全/63B_佐倉杏子-01.png",
     "hasDescription": true,
     "title": "63B_佐倉杏子-01",
+    "width": 941,
+    "height": 1672
+  },
+  {
+    "category": "墮天使",
+    "src": "images/墮天使/Rapunzel-02.png",
+    "hasDescription": true,
+    "title": "Rapunzel-02",
     "width": 941,
     "height": 1672
   },
@@ -7780,6 +7844,14 @@ window.__GALLERY_IMAGES__ = [
     "src": "images/故事2/029B_海邊花草咖啡館.png",
     "hasDescription": true,
     "title": "029B_海邊花草咖啡館",
+    "width": 941,
+    "height": 1672
+  },
+  {
+    "category": "墮天使",
+    "src": "images/墮天使/Mulan.png",
+    "hasDescription": true,
+    "title": "Mulan",
     "width": 941,
     "height": 1672
   },
@@ -10112,6 +10184,14 @@ window.__GALLERY_IMAGES__ = [
     "height": 1670
   },
   {
+    "category": "墮天使",
+    "src": "images/墮天使/Cinderella.png",
+    "hasDescription": true,
+    "title": "Cinderella",
+    "width": 941,
+    "height": 1670
+  },
+  {
     "category": "構圖",
     "src": "images/構圖/愛琴海神殿的晨光-01.png",
     "hasDescription": true,
@@ -12126,6 +12206,14 @@ window.__GALLERY_IMAGES__ = [
     "title": "35B_峰不二子-01",
     "width": 942,
     "height": 1670
+  },
+  {
+    "category": "墮天使",
+    "src": "images/墮天使/Jasmine.png",
+    "hasDescription": true,
+    "title": "Jasmine",
+    "width": 941,
+    "height": 1672
   },
   {
     "category": "故事",
