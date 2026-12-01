@@ -9,36 +9,20 @@
   "prompt_handling": "Transferred the complete standalone prompts previously synthesized from the conversation, preserving each file byte for byte.",
   "summary": {
     "source_images": 18,
-    "added": 12,
+    "added": 11,
     "skipped_duplicates": 0,
     "same_prompt_image_comparisons": 0,
     "added_by_category": {
-      "墮天使": 12
+      "墮天使": 11
     },
-    "removed_after_import": 6
+    "removed_after_import": 7
   },
   "images": [
     {
-      "source_file_id": "file_00000000279c8206856795c925922ca8",
-      "source_gallery4_path": "images/墮天使/Rapunzel.png",
-      "image": "images/墮天使/Rapunzel-01.png",
-      "prompt_file": "images/墮天使/Rapunzel-01.md",
-      "category": "墮天使",
-      "width": 941,
-      "height": 1672,
-      "size_bytes": 2865358,
-      "original_sha256": "44500a0584488b5ac82e288c07b07da973301328577d62e2041e4f6d7eab36ea",
-      "output_sha256": "44500a0584488b5ac82e288c07b07da973301328577d62e2041e4f6d7eab36ea",
-      "prompt_sha256": "e2e92b84a05306eef7c80b95490756dbd533114bc10b450c83687b66fcbde242",
-      "horizontal_mirror": false,
-      "image_at_import": "images/墮天使/Rapunzel.png",
-      "prompt_file_at_import": "images/墮天使/Rapunzel.md"
-    },
-    {
       "source_file_id": "file_000000005a9482069b49242ef719c179",
       "source_gallery4_path": "images/墮天使/Rapunzel-02.png",
-      "image": "images/墮天使/Rapunzel-02.png",
-      "prompt_file": "images/墮天使/Rapunzel-02.md",
+      "image": "images/墮天使/Rapunzel-01.png",
+      "prompt_file": "images/墮天使/Rapunzel-01.md",
       "category": "墮天使",
       "width": 941,
       "height": 1672,
@@ -46,7 +30,9 @@
       "original_sha256": "302a6e8963b5f8f0c4348d9aa58cdb83c0fde081c6a7ca38ee6f17a2e9e66724",
       "output_sha256": "302a6e8963b5f8f0c4348d9aa58cdb83c0fde081c6a7ca38ee6f17a2e9e66724",
       "prompt_sha256": "38f7eac11ae43b231faf4787a18056ca79b84e65842ae1f91d6f28f78a42dadc",
-      "horizontal_mirror": false
+      "horizontal_mirror": false,
+      "image_at_import": "images/墮天使/Rapunzel-02.png",
+      "prompt_file_at_import": "images/墮天使/Rapunzel-02.md"
     },
     {
       "source_file_id": "file_000000000f64820692218fd3160282f8",
@@ -113,8 +99,8 @@
     {
       "source_file_id": "file_00000000d24882118715ad341be6375f",
       "source_gallery4_path": "images/墮天使/Rapunzel-03.png",
-      "image": "images/墮天使/Rapunzel-03.png",
-      "prompt_file": "images/墮天使/Rapunzel-03.md",
+      "image": "images/墮天使/Rapunzel-02.png",
+      "prompt_file": "images/墮天使/Rapunzel-02.md",
       "category": "墮天使",
       "width": 941,
       "height": 1670,
@@ -122,7 +108,9 @@
       "original_sha256": "987bd171e82fa641d514e4d04240753ba3b3028824caf5d9ca89b32cae4ee2b5",
       "output_sha256": "987bd171e82fa641d514e4d04240753ba3b3028824caf5d9ca89b32cae4ee2b5",
       "prompt_sha256": "5928523994eeb29cebcb0d743b017f31f01acb21ffbddcd5ee5f7dfa6197d23c",
-      "horizontal_mirror": false
+      "horizontal_mirror": false,
+      "image_at_import": "images/墮天使/Rapunzel-03.png",
+      "prompt_file_at_import": "images/墮天使/Rapunzel-03.md"
     },
     {
       "source_file_id": "file_0000000024ac81fa8f298a7dfa436ab8",
@@ -292,6 +280,24 @@
       "horizontal_mirror": false,
       "removed_on": "2026-12-01",
       "reason": "Removed with matching prompt when selecting a version of Ariel, Aurora, or Cinderella."
+    },
+    {
+      "source_file_id": "file_00000000279c8206856795c925922ca8",
+      "source_gallery4_path": "images/墮天使/Rapunzel.png",
+      "image": "images/墮天使/Rapunzel-01.png",
+      "prompt_file": "images/墮天使/Rapunzel-01.md",
+      "category": "墮天使",
+      "width": 941,
+      "height": 1672,
+      "size_bytes": 2865358,
+      "original_sha256": "44500a0584488b5ac82e288c07b07da973301328577d62e2041e4f6d7eab36ea",
+      "output_sha256": "44500a0584488b5ac82e288c07b07da973301328577d62e2041e4f6d7eab36ea",
+      "prompt_sha256": "e2e92b84a05306eef7c80b95490756dbd533114bc10b450c83687b66fcbde242",
+      "horizontal_mirror": false,
+      "image_at_import": "images/墮天使/Rapunzel.png",
+      "prompt_file_at_import": "images/墮天使/Rapunzel.md",
+      "removed_on": "2026-12-01",
+      "reason": "Removed Rapunzel-01 and its matching prompt at user request."
     }
   ]
 }

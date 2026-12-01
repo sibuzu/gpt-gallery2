@@ -5336,14 +5336,6 @@ window.__GALLERY_IMAGES__ = [
     "height": 1670
   },
   {
-    "category": "墮天使",
-    "src": "images/墮天使/Rapunzel-03.png",
-    "hasDescription": true,
-    "title": "Rapunzel-03",
-    "width": 941,
-    "height": 1670
-  },
-  {
     "category": "構圖",
     "src": "images/構圖/無重力天空-05.png",
     "hasDescription": true,
@@ -6573,7 +6565,7 @@ window.__GALLERY_IMAGES__ = [
     "hasDescription": true,
     "title": "Rapunzel-02",
     "width": 941,
-    "height": 1672
+    "height": 1670
   },
   {
     "category": "動漫全",
