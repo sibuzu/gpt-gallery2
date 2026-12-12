@@ -69,3 +69,5 @@
 - 驗證新增檔案均出現在快照、分類數量與總數正確、同名 prompt 存在、重複跳過項目符合預期；修改 JavaScript 時執行 `node --check`，提交前執行 `git diff --check`。
 - `add` 不表示自動 commit 或 push。使用者要求提交推送時再執行；`commit all and push` 包含目前 repository 的全部新增、修改與刪除。
 - 本目錄遠端為 `sibuzu/gpt-gallery2`。推送後確認本地 HEAD 與遠端分支一致，並回報 commit ID。
+
+- 建置同時更新 `latest.webp` 與 `latest-manifest.json`，供主 Gallery 取用；新增圖片後建置並隨圖庫變更一併提交清單。同批新增圖片依路徑固定擇一。

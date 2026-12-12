@@ -10,6 +10,8 @@ from pathlib import Path
 
 from PIL import Image
 
+from latest_cover import update_latest
+
 from review_catalog import update_review_catalog
 
 
@@ -71,6 +73,7 @@ def write_if_changed(path: Path, content: str) -> bool:
 
 def main() -> None:
     images, report = scan_images()
+    update_latest(SITE_DIR, images)
     review_images = update_review_catalog(SITE_DIR)
     data_path = SITE_DIR / "scripts" / "gallery-data.js"
     marker = "// Runtime gallery2 loader\n"
