@@ -1,0 +1,19 @@
+{
+  "imported_at": "2026-12-12T06:48:54.411899+00:00",
+  "category": "墮天使",
+  "images": [
+    {
+      "image": "images/墮天使/Kasumi.png",
+      "prompt": "images/墮天使/Kasumi.md",
+      "source_file_id": "file_00000000f13081fa9e6e60e7ae577c84",
+      "source_sha256": "2181d27bfea203bd6fe8dd742b29a5e76fad5e6b2d2dfaa580d777ec7afe75fe",
+      "output_sha256": "2181d27bfea203bd6fe8dd742b29a5e76fad5e6b2d2dfaa580d777ec7afe75fe",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "mirrored": false
+    }
+  ],
+  "skipped": []
+}

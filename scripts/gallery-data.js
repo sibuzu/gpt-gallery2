@@ -12136,6 +12136,14 @@ window.__GALLERY_IMAGES__ = [
     "height": 1672
   },
   {
+    "category": "墮天使",
+    "src": "images/墮天使/Kasumi.png",
+    "hasDescription": true,
+    "title": "Kasumi",
+    "width": 941,
+    "height": 1672
+  },
+  {
     "category": "動漫",
     "src": "images/動漫/03A_Cammy-01.png",
     "hasDescription": true,
