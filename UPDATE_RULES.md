@@ -71,3 +71,5 @@
 - 本目錄遠端為 `sibuzu/gpt-gallery2`。推送後確認本地 HEAD 與遠端分支一致，並回報 commit ID。
 
 - 建置同時更新 `latest.webp` 與 `latest-manifest.json`，供主 Gallery 取用；新增圖片後建置並隨圖庫變更一併提交清單。同批新增圖片依路徑固定擇一。
+
+- 主 Gallery 從本圖庫的 `latest-manifest.json` 隨機選取封面；建置後保持清單與 `_headers` 的跨來源讀取設定可用。
